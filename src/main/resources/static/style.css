@@ -1,0 +1,17 @@
+:root { --ink: #17243a; --muted: #6b778c; --line: #e8edf4; --brand: #2357c6; }
+body { background: #f4f7fc; color: var(--ink); min-height: 100vh; }
+.app-navbar { background: linear-gradient(110deg, #173b85, #2866d5); }
+.eyebrow { color: var(--brand); font-size: .72rem; font-weight: 800; letter-spacing: .13em; }
+.panel-card { border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 28px rgba(30,55,90,.055); overflow: hidden; }
+.panel-card .card-header { background: #fff; border-bottom: 1px solid var(--line); font-weight: 700; padding: 1rem 1.1rem; }
+.form-label { font-size: .88rem; font-weight: 650; color: #34435b; }
+.form-control, .form-select { border-color: #dce3ed; min-height: 42px; }
+.form-control:focus, .form-select:focus { border-color: #83a8f5; box-shadow: 0 0 0 .2rem rgba(35,87,198,.12); }
+.stat-card { background: #fff; border: 1px solid var(--line); border-radius: 13px; padding: 1rem 1.2rem; box-shadow: 0 5px 20px rgba(30,55,90,.04); }
+.stat-label { display: block; color: var(--muted); font-size: .82rem; margin-bottom: .25rem; }
+.stat-card strong { font-size: 1.45rem; font-weight: 750; }
+table thead th { background: #f7f9fc !important; color: #58677d; font-size: .76rem; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; padding: .9rem .75rem; }
+table tbody td { font-size: .86rem; padding: .85rem .75rem; }
+.btn { border-radius: 8px; font-weight: 600; }
+.action-btn { font-size: .76rem; padding: .3rem .5rem; }
+@media (max-width: 575.98px) { main.container { padding-left: 14px; padding-right: 14px; } .stat-card { padding: .8rem 1rem; } }
